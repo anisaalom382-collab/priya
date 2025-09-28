@@ -1,0 +1,132 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body{
+    background-color: #bfc0c5;
+}
+#card {
+    height:100vh ;
+    position: relative;
+}
+#card .card{
+    background-color: white;
+    width:245px;
+    box-shadow:0 1px 1px black ;
+    border-radius: 5px; 
+    padding: 15px;
+    position: absolute;
+    left:50%;
+    top: 50%;
+    transform:translate(-50%,-50%) ;
+
+}
+#card .card .save span{
+    background-color: purple;
+    color: white;
+    font-size: 12px;
+    padding: 3px 10px;
+    line-height: 14px;
+    display: inline-block;
+    border-radius: 0 15px 15px 0;
+    position: absolute;
+    left: 0;
+    
+}
+#card .caed .details h4{
+    line-height:18px ;
+    text-align: left;
+}
+#card .card .details h4 a{
+    text-decoration: none;
+    color: black;
+    font-size: 14px;
+
+}
+#card .card .details h4:hover a {
+    text-decoration: underline;
+    color: red;
+} 
+#card .card ul {
+    padding: 15px 0 15px 15px;
+}
+#card .card ul li{
+    font-size: 13px;
+   color: gray;
+}
+#card .card .price{
+    line-height: 22px;
+    font-size: 17px;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 10px;
+
+}
+#card .card .price span:nth-child(1){
+    color: red;
+}
+
+    
+
+
+#card .card .price span:nth-child(2){
+    text-decoration: line-through;
+    font-size: 12px;
+    color: gray;
+    margin-left: 2px;
+}
+#card .card .action button:first-child{
+    background-color: rgba(20, 20, 237, 0.221);
+    display: block;
+    width:100% ;
+    opacity: 1;
+    border: none;
+    padding: 5px;
+    border-radius: 3px;
+    color: blue;
+    text-transform: capitalize;
+    display: flex;
+    line-height: 0;
+    justify-content: center;
+    cursor: pointer;
+    align-items: center;
+
+}
+#card .card .action button:first-child:hover{
+    background-color: blue;
+    color:white
+}
+
+#card .card .action button:first-child span:last-child{
+    margin-left: 10px;
+}
+#card .card .action button:last-child{
+    margin-top: 10px;
+    background-color: transparent;
+    display: block;
+    width:100% ;
+    opacity: 1;
+    border: none;
+    padding: 5px;
+    border-radius: 3px;
+    color: rgb(86, 86, 88);
+    text-transform: capitalize;
+    display: flex;
+    line-height: 0;
+    justify-content: center;
+    cursor: pointer;
+    align-items: center;
+}
+#card .card .action button:last-child span :last-child{
+    margin-left: 10px;
+}
+#card .card .action button:last-child:hover{
+    background-color: blue;
+    color: white;
+    
+}
+
+
